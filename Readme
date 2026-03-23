@@ -1,0 +1,116 @@
+# 🛍️ E-Commerce Platform (ShopHub)
+
+A modern, full-stack e-commerce application built with **React, Tailwind CSS, TypeScript, Node.js, and MongoDB**.
+Supports user authentication, product management, checkout, and payments.
+
+---
+
+## 🚀 Features
+
+* 🔐 **User Authentication**
+  Login, registration, and JWT-based sessions.
+
+* 🛒 **Product Catalog**
+  Filter, search, and paginate products.
+
+* 🧺 **Shopping Cart**
+  Add/remove items and adjust quantities.
+
+* 💳 **Checkout & Payments**
+  Integrated with Razorpay.
+
+* 📱 **Responsive Design**
+  Fully mobile-friendly UI.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend**: React, TypeScript, Tailwind CSS
+* **Backend**: Node.js, Express
+* **Database**: MongoDB (Mongoose)
+* **Authentication**: JWT, Bcrypt
+* **Payments**: Razorpay API
+
+---
+
+## ⚙️ Installation
+
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/Devanshusharma89/PocketCart-APP.git
+cd PocketCart-APP
+```
+
+---
+
+### 2️⃣ Setup Backend
+
+```bash
+cd backend
+npm install
+cp .env.example .env   # Add your MongoDB & Razorpay keys
+npm start
+```
+
+---
+
+### 3️⃣ Setup Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+---
+
+## 🌐 Environment Variables
+
+Create a `.env` file in the backend folder and add:
+
+```
+MONGO_URI=your_mongodb_connection
+JWT_SECRET=your_secret_key
+RAZORPAY_KEY_ID=your_key
+RAZORPAY_KEY_SECRET=your_secret
+```
+
+---
+
+## 📦 Folder Structure
+
+```
+├── backend
+│   ├── controllers
+│   ├── models
+│   ├── routes
+│   └── server.js
+│
+├── frontend
+│   ├── src
+│   ├── components
+│   └── pages
+```
+
+---
+
+## 🚀 Future Improvements
+
+* Wishlist functionality
+* Order history & tracking
+* Admin dashboard
+* Product reviews & ratings
+
+---
+
+## 🤝 Contributing
+
+Pull requests are welcome! For major changes, please open an issue first.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
